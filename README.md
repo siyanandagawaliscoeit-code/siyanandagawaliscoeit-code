@@ -17,8 +17,17 @@ I'm a Computer Engineering graduate in Information Technology, passionate about 
 - **Tools:** Git, GitHub, VS Code
 
 ### 📂 My Projects
-- Python Coding Practice
-- Java Coding Practice
+
+### 🐍 Python Coding Practice
+Python programs, beginner exercises and problem-solving challenges.
+
+[View Project](https://github.com/siyanandagawaliscoeit-code/python-practice)
+
+### ☕ Java Coding Practice
+Java programs, coding exercises and placement preparation.
+
+[View Project](https://github.com/siyanandagawaliscoeit-code/Java-Coding-Practice)
+
 
 ### 🤝 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/siya-nandagawali-9152b5235/
