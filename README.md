@@ -1,16 +1,16 @@
-# Hi, I'm Siya Nandagawali! 👋
+# Hi, I'm Siya Nandagawali! 
 
 ### Aspiring Software Developer | IT Graduate
 
 I'm a Computer Engineering graduate in Information Technology, passionate about software development, problem-solving, and learning new technologies.
 
 - 🎓 BE in Information Technology (2024)
-- 💻 Interested in Software Development and Python Programming
-- 🌱 Currently improving my coding and problem-solving skills
-- 🔍 Exploring Java, Python, SQL and Web Development
+-  Interested in Software Development and Python Programming
+- Currently improving my coding and problem-solving skills
+- Exploring Java, Python, SQL and Web Development
 - 📍 Pune, Maharashtra, India
 
-### 🛠️ Technical Skills
+###  Technical Skills
 - **Programming:** Python, Java, C++
 - **Web Technologies:** HTML, CSS, JavaScript
 - **Database:** MySQL
@@ -18,18 +18,18 @@ I'm a Computer Engineering graduate in Information Technology, passionate about 
 
 ### 📂 My Projects
 
-### 🐍 Python Coding Practice
+###  Python Coding Practice
 Python programs, beginner exercises and problem-solving challenges.
 
 [View Project](https://github.com/siyanandagawaliscoeit-code/python-practice)
 
-### ☕ Java Coding Practice
+###  Java Coding Practice
 Java programs, coding exercises and placement preparation.
 
 [View Project](https://github.com/siyanandagawaliscoeit-code/Java-Coding-Practice)
 
 
-### 🤝 Connect With Me
+###  Connect With Me
 - LinkedIn: https://www.linkedin.com/in/siya-nandagawali-9152b5235/
 
 
@@ -37,12 +37,12 @@ Java programs, coding exercises and placement preparation.
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=siyanandagawaliscoeit-code&show_icons=true&theme=tokyonight)
 
-## 💻 Most Used Languages
+##  Most Used Languages
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=siyanandagawaliscoeit-code&layout=compact&theme=tokyonight)
 
 
-## 🛠️ Languages & Tools
+##  Languages & Tools
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
