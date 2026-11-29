@@ -23,3 +23,11 @@ I'm a Computer Engineering graduate in Information Technology, passionate about 
 ### 🤝 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/siya-nandagawali-9152b5235/
 
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=siyanandagawaliscoeit-code&show_icons=true&theme=tokyonight)
+
+## 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=siyanandagawaliscoeit-code&layout=compact&theme=tokyonight)
